@@ -6,11 +6,16 @@ const User = require("./models/User");
 const Food = require("./models/Food");
 const Meal = require("./models/Meal");
 const foodRoutes = require("./routes/FoodRoutes");
+const userRoutes = require("./routes/UserRoutes");
+const mealsRoutes = require("./routes/MealRoutes");
+
 
 const app = express();
 app.use(express.json());
 app.use(cors());
 app.use("/api/foods", foodRoutes);
+app.use("/api/users", userRoutes);
+app.use("/api/meals", mealsRoutes);
 
 // Подключение к MongoDB
 mongoose.connect("mongodb://localhost:27017/foodtracker")

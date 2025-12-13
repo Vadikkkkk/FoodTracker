@@ -8,7 +8,7 @@ router.post("/", async (req, res) => {
     const user = new User({
       name: req.body.name,
       email: req.body.email,
-      birthdate: req.body.birthdate,
+      birth_date: req.body.birth_date,
       weight_kg: req.body.weight_kg,
       height_cm: req.body.height_cm,
       gender: req.body.gender
